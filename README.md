@@ -102,12 +102,27 @@ Bootstrap intervals are seeded and do reproduce: 20,000 draws resampling whole d
 
 ## Citation
 
+Please cite the paper:
+
 ```bibtex
 @article{richardson2026subgraph,
   author  = {Richardson, Robert},
   title   = {Joint {B}ayesian Selection of Schema Subgraphs for Database Question Answering},
   journal = {arXiv preprint arXiv:2609.20294},
   year    = {2026}
+}
+```
+
+To cite this code specifically, use the archived release. The DOI below is the
+concept DOI, which always resolves to the most recent version:
+
+```bibtex
+@software{richardson2027subgraphcode,
+  author  = {Richardson, Robert},
+  title   = {Joint {B}ayesian Selection of Schema Subgraphs for Database Question Answering},
+  year    = {2027},
+  doi     = {10.5281/zenodo.25883232},
+  url     = {https://doi.org/10.5281/zenodo.25883232}
 }
 ```
 
