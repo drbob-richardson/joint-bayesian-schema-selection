@@ -1,0 +1,64 @@
+{
+ "dataset": "bird_big",
+ "max_tables_retained": 14,
+ "dedup_edges": true,
+ "databases": [
+  {
+   "db": "books",
+   "V": 15,
+   "E": 7,
+   "queries": 167,
+   "retained": false
+  },
+  {
+   "db": "hockey",
+   "V": 22,
+   "E": 24,
+   "queries": 143,
+   "retained": false
+  },
+  {
+   "db": "mondial_geo",
+   "V": 34,
+   "E": 0,
+   "queries": 250,
+   "retained": false
+  },
+  {
+   "db": "movie_3",
+   "V": 16,
+   "E": 0,
+   "queries": 237,
+   "retained": false
+  },
+  {
+   "db": "movies_4",
+   "V": 17,
+   "E": 13,
+   "queries": 136,
+   "retained": false
+  },
+  {
+   "db": "public_review_platform",
+   "V": 15,
+   "E": 0,
+   "queries": 276,
+   "retained": false
+  },
+  {
+   "db": "soccer_2016",
+   "V": 21,
+   "E": 22,
+   "queries": 198,
+   "retained": false
+  },
+  {
+   "db": "works_cycles",
+   "V": 65,
+   "E": 60,
+   "queries": 341,
+   "retained": false
+  }
+ ],
+ "skipped": {}
+}

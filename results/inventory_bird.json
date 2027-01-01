@@ -1,0 +1,64 @@
+{
+ "dataset": "bird",
+ "max_tables_retained": 14,
+ "dedup_edges": false,
+ "databases": [
+  {
+   "db": "california_schools",
+   "V": 3,
+   "E": 2,
+   "queries": 61,
+   "retained": true
+  },
+  {
+   "db": "debit_card_specializing",
+   "V": 6,
+   "E": 2,
+   "queries": 42,
+   "retained": true
+  },
+  {
+   "db": "financial",
+   "V": 8,
+   "E": 8,
+   "queries": 96,
+   "retained": true
+  },
+  {
+   "db": "formula_1",
+   "V": 14,
+   "E": 19,
+   "queries": 91,
+   "retained": true
+  },
+  {
+   "db": "student_club",
+   "V": 8,
+   "E": 8,
+   "queries": 86,
+   "retained": true
+  },
+  {
+   "db": "superhero",
+   "V": 10,
+   "E": 11,
+   "queries": 101,
+   "retained": true
+  },
+  {
+   "db": "thrombosis_prediction",
+   "V": 3,
+   "E": 2,
+   "queries": 87,
+   "retained": true
+  },
+  {
+   "db": "toxicology",
+   "V": 4,
+   "E": 5,
+   "queries": 75,
+   "retained": true
+  }
+ ],
+ "skipped": {}
+}

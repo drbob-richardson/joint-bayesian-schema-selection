@@ -1,0 +1,148 @@
+{
+ "dataset": "spider",
+ "max_tables_retained": 14,
+ "dedup_edges": false,
+ "databases": [
+  {
+   "db": "battle_death",
+   "V": 3,
+   "E": 2,
+   "queries": 7,
+   "retained": true
+  },
+  {
+   "db": "car_1",
+   "V": 6,
+   "E": 5,
+   "queries": 58,
+   "retained": true
+  },
+  {
+   "db": "concert_singer",
+   "V": 4,
+   "E": 3,
+   "queries": 18,
+   "retained": true
+  },
+  {
+   "db": "course_teach",
+   "V": 3,
+   "E": 2,
+   "queries": 12,
+   "retained": true
+  },
+  {
+   "db": "cre_Doc_Template_Mgt",
+   "V": 4,
+   "E": 3,
+   "queries": 30,
+   "retained": true
+  },
+  {
+   "db": "dog_kennels",
+   "V": 8,
+   "E": 7,
+   "queries": 52,
+   "retained": true
+  },
+  {
+   "db": "employee_hire_evaluation",
+   "V": 4,
+   "E": 3,
+   "queries": 12,
+   "retained": true
+  },
+  {
+   "db": "flight_2",
+   "V": 3,
+   "E": 2,
+   "queries": 48,
+   "retained": true
+  },
+  {
+   "db": "museum_visit",
+   "V": 3,
+   "E": 2,
+   "queries": 8,
+   "retained": true
+  },
+  {
+   "db": "network_1",
+   "V": 3,
+   "E": 4,
+   "queries": 32,
+   "retained": true
+  },
+  {
+   "db": "orchestra",
+   "V": 4,
+   "E": 3,
+   "queries": 12,
+   "retained": true
+  },
+  {
+   "db": "pets_1",
+   "V": 3,
+   "E": 2,
+   "queries": 26,
+   "retained": true
+  },
+  {
+   "db": "poker_player",
+   "V": 2,
+   "E": 1,
+   "queries": 16,
+   "retained": true
+  },
+  {
+   "db": "real_estate_properties",
+   "V": 5,
+   "E": 4,
+   "queries": 2,
+   "retained": true
+  },
+  {
+   "db": "singer",
+   "V": 2,
+   "E": 1,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "student_transcripts_tracking",
+   "V": 11,
+   "E": 11,
+   "queries": 36,
+   "retained": true
+  },
+  {
+   "db": "tvshow",
+   "V": 3,
+   "E": 2,
+   "queries": 18,
+   "retained": true
+  },
+  {
+   "db": "voter_1",
+   "V": 3,
+   "E": 2,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "world_1",
+   "V": 4,
+   "E": 2,
+   "queries": 46,
+   "retained": true
+  },
+  {
+   "db": "wta_1",
+   "V": 3,
+   "E": 3,
+   "queries": 10,
+   "retained": true
+  }
+ ],
+ "skipped": {}
+}

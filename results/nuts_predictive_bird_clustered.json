@@ -1,0 +1,337 @@
+{
+ "dataset": "bird",
+ "B": 20000,
+ "n_databases": 8,
+ "folds": [
+  "california_schools",
+  "debit_card_specializing",
+  "financial",
+  "formula_1",
+  "student_club",
+  "superhero",
+  "thrombosis_prediction",
+  "toxicology"
+ ],
+ "rows": [
+  {
+   "mode": "plugin-mean",
+   "contrast": "laplace-200-laplace-20",
+   "metric": "qrec",
+   "mean": 0.004355764214919145,
+   "lo": 0.0002759381898454747,
+   "hi": 0.00829193844154035,
+   "frac_valid": 1.0,
+   "resolved": true
+  },
+  {
+   "mode": "plugin-mean",
+   "contrast": "laplace-200-laplace-20",
+   "metric": "qbrier",
+   "mean": 0.005204530857806155,
+   "lo": -0.0008915419476305964,
+   "hi": 0.01426849225733857,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "plugin-mean",
+   "contrast": "laplace-200-laplace-20",
+   "metric": "qll",
+   "mean": 0.016415309192529207,
+   "lo": -0.0008141058215569986,
+   "hi": 0.040005639293870535,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "plugin-mean",
+   "contrast": "laplace-200-laplace-20",
+   "metric": "qlp",
+   "mean": -0.05159411362933563,
+   "lo": -0.12338300209707793,
+   "hi": -0.0010182235818568038,
+   "frac_valid": 1.0,
+   "resolved": true
+  },
+  {
+   "mode": "plugin-mean",
+   "contrast": "laplace-200-laplace-20",
+   "metric": "qcov",
+   "mean": -0.001564945226917058,
+   "lo": -0.02359882005899705,
+   "hi": 0.018062917004427217,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "plugin-mean",
+   "contrast": "nuts-200-laplace-200",
+   "metric": "qrec",
+   "mean": -0.0004434011476264999,
+   "lo": -0.0072497420020639835,
+   "hi": 0.005340078695896572,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "plugin-mean",
+   "contrast": "nuts-200-laplace-200",
+   "metric": "qbrier",
+   "mean": 0.003640321028690952,
+   "lo": -0.028725655613338934,
+   "hi": 0.035715105828097976,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "plugin-mean",
+   "contrast": "nuts-200-laplace-200",
+   "metric": "qll",
+   "mean": 0.014175890720508521,
+   "lo": -0.0762265756244832,
+   "hi": 0.11312349076941179,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "plugin-mean",
+   "contrast": "nuts-200-laplace-200",
+   "metric": "qlp",
+   "mean": 0.010814316185251234,
+   "lo": -0.22872761581130488,
+   "hi": 0.23011361193160357,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "plugin-mean",
+   "contrast": "nuts-200-laplace-200",
+   "metric": "qcov",
+   "mean": -0.06259780907668232,
+   "lo": -0.13064272321623233,
+   "hi": -0.00390625,
+   "frac_valid": 1.0,
+   "resolved": true
+  },
+  {
+   "mode": "predictive",
+   "contrast": "laplace-200-laplace-20",
+   "metric": "qrec",
+   "mean": 0.006259780907668232,
+   "lo": 0.0006924253870866827,
+   "hi": 0.011083052749719418,
+   "frac_valid": 1.0,
+   "resolved": true
+  },
+  {
+   "mode": "predictive",
+   "contrast": "laplace-200-laplace-20",
+   "metric": "qbrier",
+   "mean": 0.0021008878414189246,
+   "lo": -0.001382627848565263,
+   "hi": 0.006732628147236604,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive",
+   "contrast": "laplace-200-laplace-20",
+   "metric": "qll",
+   "mean": 0.004342833134500604,
+   "lo": -0.0052021139088006445,
+   "hi": 0.014601950479666528,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive",
+   "contrast": "laplace-200-laplace-20",
+   "metric": "qlp",
+   "mean": -0.022158589660891514,
+   "lo": -0.0367809517228039,
+   "hi": -0.010613735432367958,
+   "frac_valid": 1.0,
+   "resolved": true
+  },
+  {
+   "mode": "predictive",
+   "contrast": "laplace-200-laplace-20",
+   "metric": "qcov",
+   "mean": -0.006259780907668232,
+   "lo": -0.015781922525107604,
+   "hi": 0.0033613445378151263,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive",
+   "contrast": "nuts-200-laplace-200",
+   "metric": "qrec",
+   "mean": 0.0002608242044861764,
+   "lo": -0.004504504504504505,
+   "hi": 0.0052238805970149255,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive",
+   "contrast": "nuts-200-laplace-200",
+   "metric": "qbrier",
+   "mean": -0.012730736958153523,
+   "lo": -0.037737264081448056,
+   "hi": 0.01651896381541383,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive",
+   "contrast": "nuts-200-laplace-200",
+   "metric": "qll",
+   "mean": -0.030537598416856316,
+   "lo": -0.09015008708845587,
+   "hi": 0.04262233478353739,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive",
+   "contrast": "nuts-200-laplace-200",
+   "metric": "qlp",
+   "mean": 0.1829335781309113,
+   "lo": 0.07582841120278166,
+   "hi": 0.2675685149051304,
+   "frac_valid": 1.0,
+   "resolved": true
+  },
+  {
+   "mode": "predictive",
+   "contrast": "nuts-200-laplace-200",
+   "metric": "qcov",
+   "mean": 0.004694835680751174,
+   "lo": -0.012588184685976484,
+   "hi": 0.023008849557522124,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive-minus-plugin",
+   "contrast": "laplace-20",
+   "metric": "qbrier",
+   "mean": 0.014838994440477267,
+   "lo": -0.0034903591547063373,
+   "hi": 0.030864814416371192,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive-minus-plugin",
+   "contrast": "laplace-20",
+   "metric": "qll",
+   "mean": 0.03223148996659668,
+   "lo": -0.018295712702497254,
+   "hi": 0.07712785972178168,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive-minus-plugin",
+   "contrast": "laplace-20",
+   "metric": "qlp",
+   "mean": -0.23687463130896877,
+   "lo": -0.3990601234451937,
+   "hi": -0.016918104556175245,
+   "frac_valid": 1.0,
+   "resolved": true
+  },
+  {
+   "mode": "predictive-minus-plugin",
+   "contrast": "laplace-20",
+   "metric": "qrec",
+   "mean": 0.0008346374543557645,
+   "lo": -0.007618377871542428,
+   "hi": 0.011893823379275142,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive-minus-plugin",
+   "contrast": "laplace-200",
+   "metric": "qbrier",
+   "mean": 0.011735351424090039,
+   "lo": -0.005242252645555186,
+   "hi": 0.026495999682418326,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive-minus-plugin",
+   "contrast": "laplace-200",
+   "metric": "qll",
+   "mean": 0.02015901390856808,
+   "lo": -0.0332364249624258,
+   "hi": 0.0655358759113509,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive-minus-plugin",
+   "contrast": "laplace-200",
+   "metric": "qlp",
+   "mean": -0.20743910734052462,
+   "lo": -0.4091130560164996,
+   "hi": 0.07982882288697568,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive-minus-plugin",
+   "contrast": "laplace-200",
+   "metric": "qrec",
+   "mean": 0.002738654147104852,
+   "lo": -0.00257201646090535,
+   "hi": 0.008539458186101297,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive-minus-plugin",
+   "contrast": "nuts-200",
+   "metric": "qbrier",
+   "mean": -0.004635706562754437,
+   "lo": -0.022555711448505666,
+   "hi": 0.012424101646380668,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive-minus-plugin",
+   "contrast": "nuts-200",
+   "metric": "qll",
+   "mean": -0.024554475228796755,
+   "lo": -0.08723720196422297,
+   "hi": 0.03002758381881608,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive-minus-plugin",
+   "contrast": "nuts-200",
+   "metric": "qlp",
+   "mean": -0.03531984539486458,
+   "lo": -0.191884616526613,
+   "hi": 0.13702007194907231,
+   "frac_valid": 1.0,
+   "resolved": false
+  },
+  {
+   "mode": "predictive-minus-plugin",
+   "contrast": "nuts-200",
+   "metric": "qrec",
+   "mean": 0.003442879499217526,
+   "lo": -0.005775577557755776,
+   "hi": 0.014343681292419442,
+   "frac_valid": 1.0,
+   "resolved": false
+  }
+ ]
+}

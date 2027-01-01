@@ -1,0 +1,512 @@
+{
+ "dataset": "bird_full",
+ "max_tables_retained": 14,
+ "dedup_edges": true,
+ "databases": [
+  {
+   "db": "address",
+   "V": 9,
+   "E": 10,
+   "queries": 148,
+   "retained": true
+  },
+  {
+   "db": "airline",
+   "V": 3,
+   "E": 2,
+   "queries": 66,
+   "retained": true
+  },
+  {
+   "db": "app_store",
+   "V": 2,
+   "E": 1,
+   "queries": 44,
+   "retained": true
+  },
+  {
+   "db": "authors",
+   "V": 5,
+   "E": 4,
+   "queries": 137,
+   "retained": true
+  },
+  {
+   "db": "beer_factory",
+   "V": 7,
+   "E": 9,
+   "queries": 109,
+   "retained": true
+  },
+  {
+   "db": "bike_share_1",
+   "V": 4,
+   "E": 0,
+   "queries": 82,
+   "retained": true
+  },
+  {
+   "db": "book_publishing_company",
+   "V": 11,
+   "E": 10,
+   "queries": 62,
+   "retained": true
+  },
+  {
+   "db": "california_schools",
+   "V": 3,
+   "E": 2,
+   "queries": 61,
+   "retained": true
+  },
+  {
+   "db": "car_retails",
+   "V": 8,
+   "E": 5,
+   "queries": 108,
+   "retained": true
+  },
+  {
+   "db": "card_games",
+   "V": 6,
+   "E": 4,
+   "queries": 118,
+   "retained": true
+  },
+  {
+   "db": "cars",
+   "V": 4,
+   "E": 4,
+   "queries": 84,
+   "retained": true
+  },
+  {
+   "db": "chicago_crime",
+   "V": 7,
+   "E": 6,
+   "queries": 139,
+   "retained": true
+  },
+  {
+   "db": "citeseer",
+   "V": 3,
+   "E": 1,
+   "queries": 15,
+   "retained": true
+  },
+  {
+   "db": "codebase_comments",
+   "V": 4,
+   "E": 0,
+   "queries": 99,
+   "retained": true
+  },
+  {
+   "db": "codebase_community",
+   "V": 8,
+   "E": 10,
+   "queries": 130,
+   "retained": true
+  },
+  {
+   "db": "coinmarketcap",
+   "V": 2,
+   "E": 0,
+   "queries": 42,
+   "retained": true
+  },
+  {
+   "db": "college_completion",
+   "V": 4,
+   "E": 4,
+   "queries": 67,
+   "retained": true
+  },
+  {
+   "db": "computer_student",
+   "V": 4,
+   "E": 3,
+   "queries": 53,
+   "retained": true
+  },
+  {
+   "db": "cookbook",
+   "V": 4,
+   "E": 4,
+   "queries": 69,
+   "retained": true
+  },
+  {
+   "db": "craftbeer",
+   "V": 2,
+   "E": 0,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "cs_semester",
+   "V": 5,
+   "E": 4,
+   "queries": 87,
+   "retained": true
+  },
+  {
+   "db": "debit_card_specializing",
+   "V": 5,
+   "E": 1,
+   "queries": 49,
+   "retained": true
+  },
+  {
+   "db": "disney",
+   "V": 5,
+   "E": 3,
+   "queries": 74,
+   "retained": true
+  },
+  {
+   "db": "donor",
+   "V": 4,
+   "E": 2,
+   "queries": 117,
+   "retained": true
+  },
+  {
+   "db": "european_football_1",
+   "V": 2,
+   "E": 1,
+   "queries": 40,
+   "retained": true
+  },
+  {
+   "db": "european_football_2",
+   "V": 7,
+   "E": 5,
+   "queries": 102,
+   "retained": true
+  },
+  {
+   "db": "financial",
+   "V": 8,
+   "E": 8,
+   "queries": 96,
+   "retained": true
+  },
+  {
+   "db": "food_inspection",
+   "V": 3,
+   "E": 2,
+   "queries": 65,
+   "retained": true
+  },
+  {
+   "db": "food_inspection_2",
+   "V": 5,
+   "E": 4,
+   "queries": 118,
+   "retained": true
+  },
+  {
+   "db": "formula_1",
+   "V": 13,
+   "E": 19,
+   "queries": 135,
+   "retained": true
+  },
+  {
+   "db": "genes",
+   "V": 3,
+   "E": 2,
+   "queries": 19,
+   "retained": true
+  },
+  {
+   "db": "human_resources",
+   "V": 3,
+   "E": 2,
+   "queries": 43,
+   "retained": true
+  },
+  {
+   "db": "ice_hockey_draft",
+   "V": 4,
+   "E": 3,
+   "queries": 79,
+   "retained": true
+  },
+  {
+   "db": "image_and_language",
+   "V": 6,
+   "E": 5,
+   "queries": 102,
+   "retained": true
+  },
+  {
+   "db": "language_corpus",
+   "V": 6,
+   "E": 7,
+   "queries": 73,
+   "retained": true
+  },
+  {
+   "db": "law_episode",
+   "V": 6,
+   "E": 6,
+   "queries": 105,
+   "retained": true
+  },
+  {
+   "db": "legislator",
+   "V": 5,
+   "E": 3,
+   "queries": 125,
+   "retained": true
+  },
+  {
+   "db": "mental_health_survey",
+   "V": 3,
+   "E": 0,
+   "queries": 39,
+   "retained": true
+  },
+  {
+   "db": "menu",
+   "V": 4,
+   "E": 3,
+   "queries": 79,
+   "retained": true
+  },
+  {
+   "db": "movie",
+   "V": 3,
+   "E": 2,
+   "queries": 42,
+   "retained": true
+  },
+  {
+   "db": "movie_platform",
+   "V": 5,
+   "E": 5,
+   "queries": 119,
+   "retained": true
+  },
+  {
+   "db": "movielens",
+   "V": 7,
+   "E": 0,
+   "queries": 94,
+   "retained": true
+  },
+  {
+   "db": "music_platform_2",
+   "V": 4,
+   "E": 0,
+   "queries": 56,
+   "retained": true
+  },
+  {
+   "db": "music_tracker",
+   "V": 2,
+   "E": 0,
+   "queries": 30,
+   "retained": true
+  },
+  {
+   "db": "olympics",
+   "V": 11,
+   "E": 10,
+   "queries": 158,
+   "retained": true
+  },
+  {
+   "db": "professional_basketball",
+   "V": 9,
+   "E": 7,
+   "queries": 117,
+   "retained": true
+  },
+  {
+   "db": "regional_sales",
+   "V": 6,
+   "E": 5,
+   "queries": 124,
+   "retained": true
+  },
+  {
+   "db": "restaurant",
+   "V": 3,
+   "E": 3,
+   "queries": 78,
+   "retained": true
+  },
+  {
+   "db": "retail_complains",
+   "V": 6,
+   "E": 6,
+   "queries": 140,
+   "retained": true
+  },
+  {
+   "db": "retail_world",
+   "V": 8,
+   "E": 7,
+   "queries": 188,
+   "retained": true
+  },
+  {
+   "db": "retails",
+   "V": 8,
+   "E": 8,
+   "queries": 174,
+   "retained": true
+  },
+  {
+   "db": "sales",
+   "V": 4,
+   "E": 3,
+   "queries": 82,
+   "retained": true
+  },
+  {
+   "db": "sales_in_weather",
+   "V": 3,
+   "E": 2,
+   "queries": 57,
+   "retained": true
+  },
+  {
+   "db": "shakespeare",
+   "V": 4,
+   "E": 0,
+   "queries": 86,
+   "retained": true
+  },
+  {
+   "db": "shipping",
+   "V": 5,
+   "E": 4,
+   "queries": 99,
+   "retained": true
+  },
+  {
+   "db": "shooting",
+   "V": 3,
+   "E": 2,
+   "queries": 14,
+   "retained": true
+  },
+  {
+   "db": "simpson_episodes",
+   "V": 7,
+   "E": 7,
+   "queries": 150,
+   "retained": true
+  },
+  {
+   "db": "social_media",
+   "V": 3,
+   "E": 2,
+   "queries": 56,
+   "retained": true
+  },
+  {
+   "db": "software_company",
+   "V": 5,
+   "E": 0,
+   "queries": 50,
+   "retained": true
+  },
+  {
+   "db": "student_club",
+   "V": 8,
+   "E": 8,
+   "queries": 123,
+   "retained": true
+  },
+  {
+   "db": "student_loan",
+   "V": 10,
+   "E": 9,
+   "queries": 145,
+   "retained": true
+  },
+  {
+   "db": "superhero",
+   "V": 10,
+   "E": 9,
+   "queries": 115,
+   "retained": true
+  },
+  {
+   "db": "superstore",
+   "V": 6,
+   "E": 8,
+   "queries": 112,
+   "retained": true
+  },
+  {
+   "db": "synthea",
+   "V": 11,
+   "E": 16,
+   "queries": 176,
+   "retained": true
+  },
+  {
+   "db": "talkingdata",
+   "V": 12,
+   "E": 7,
+   "queries": 143,
+   "retained": true
+  },
+  {
+   "db": "thrombosis_prediction",
+   "V": 3,
+   "E": 2,
+   "queries": 139,
+   "retained": true
+  },
+  {
+   "db": "toxicology",
+   "V": 4,
+   "E": 4,
+   "queries": 102,
+   "retained": true
+  },
+  {
+   "db": "trains",
+   "V": 2,
+   "E": 1,
+   "queries": 28,
+   "retained": true
+  },
+  {
+   "db": "university",
+   "V": 6,
+   "E": 5,
+   "queries": 105,
+   "retained": true
+  },
+  {
+   "db": "video_games",
+   "V": 8,
+   "E": 7,
+   "queries": 155,
+   "retained": true
+  },
+  {
+   "db": "world",
+   "V": 3,
+   "E": 2,
+   "queries": 75,
+   "retained": true
+  },
+  {
+   "db": "world_development_indicators",
+   "V": 6,
+   "E": 6,
+   "queries": 109,
+   "retained": true
+  }
+ ],
+ "skipped": {}
+}

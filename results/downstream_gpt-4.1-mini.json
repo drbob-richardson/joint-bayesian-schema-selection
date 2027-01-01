@@ -1,0 +1,58 @@
+{
+ "model": "gpt-4.1-mini",
+ "k": 5,
+ "databases": [
+  "financial",
+  "formula_1",
+  "student_club",
+  "superhero"
+ ],
+ "n": 374,
+ "n_disagree": 116,
+ "ex": {
+  "full": 0.5668449197860963,
+  "indep": 0.5588235294117647,
+  "coupled": 0.553475935828877,
+  "oracle": 0.6203208556149733
+ },
+ "containment": {
+  "full": 1.0,
+  "indep": 0.8262032085561497,
+  "coupled": 0.8770053475935828,
+  "oracle": 1.0
+ },
+ "ex_on_disagree": {
+  "full": 0.4482758620689655,
+  "indep": 0.47413793103448276,
+  "coupled": 0.45689655172413796,
+  "oracle": 0.5086206896551724
+ },
+ "strata": {
+  "both": {
+   "n": 307,
+   "indep": 0.6254071661237784,
+   "coupled": 0.6156351791530945
+  },
+  "coupled_only": {
+   "n": 21,
+   "indep": 0.19047619047619047,
+   "coupled": 0.3333333333333333
+  },
+  "indep_only": {
+   "n": 2,
+   "indep": 0.0,
+   "coupled": 0.0
+  },
+  "neither": {
+   "n": 44,
+   "indep": 0.29545454545454547,
+   "coupled": 0.25
+  }
+ },
+ "nongold_shown": {
+  "full": 7.572192513368984,
+  "indep": 2.7566844919786098,
+  "coupled": 2.7032085561497325,
+  "oracle": 0.0
+ }
+}

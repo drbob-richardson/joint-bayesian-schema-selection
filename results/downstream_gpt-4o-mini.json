@@ -1,0 +1,30 @@
+{
+ "model": "gpt-4o-mini",
+ "k": 5,
+ "databases": [
+  "financial",
+  "formula_1",
+  "student_club",
+  "superhero"
+ ],
+ "n": 374,
+ "n_disagree": 116,
+ "ex": {
+  "full": 0.49732620320855614,
+  "indep": 0.4786096256684492,
+  "coupled": 0.45454545454545453,
+  "oracle": 0.5748663101604278
+ },
+ "containment": {
+  "full": 1.0,
+  "indep": 0.8262032085561497,
+  "coupled": 0.8770053475935828,
+  "oracle": 1.0
+ },
+ "ex_on_disagree": {
+  "full": 0.3448275862068966,
+  "indep": 0.39655172413793105,
+  "coupled": 0.31896551724137934,
+  "oracle": 0.46551724137931033
+ }
+}

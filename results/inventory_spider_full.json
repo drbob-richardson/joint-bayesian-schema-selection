@@ -1,0 +1,1121 @@
+{
+ "dataset": "spider_full",
+ "max_tables_retained": 14,
+ "dedup_edges": false,
+ "databases": [
+  {
+   "db": "activity_1",
+   "V": 5,
+   "E": 4,
+   "queries": 48,
+   "retained": true
+  },
+  {
+   "db": "aircraft",
+   "V": 5,
+   "E": 4,
+   "queries": 24,
+   "retained": true
+  },
+  {
+   "db": "allergy_1",
+   "V": 3,
+   "E": 2,
+   "queries": 26,
+   "retained": true
+  },
+  {
+   "db": "apartment_rentals",
+   "V": 6,
+   "E": 6,
+   "queries": 34,
+   "retained": true
+  },
+  {
+   "db": "architecture",
+   "V": 3,
+   "E": 2,
+   "queries": 9,
+   "retained": true
+  },
+  {
+   "db": "assets_maintenance",
+   "V": 14,
+   "E": 18,
+   "queries": 23,
+   "retained": true
+  },
+  {
+   "db": "battle_death",
+   "V": 3,
+   "E": 2,
+   "queries": 7,
+   "retained": true
+  },
+  {
+   "db": "behavior_monitoring",
+   "V": 11,
+   "E": 13,
+   "queries": 22,
+   "retained": true
+  },
+  {
+   "db": "bike_1",
+   "V": 4,
+   "E": 1,
+   "queries": 38,
+   "retained": true
+  },
+  {
+   "db": "body_builder",
+   "V": 2,
+   "E": 1,
+   "queries": 11,
+   "retained": true
+  },
+  {
+   "db": "book_2",
+   "V": 2,
+   "E": 1,
+   "queries": 4,
+   "retained": true
+  },
+  {
+   "db": "browser_web",
+   "V": 3,
+   "E": 2,
+   "queries": 9,
+   "retained": true
+  },
+  {
+   "db": "candidate_poll",
+   "V": 2,
+   "E": 1,
+   "queries": 12,
+   "retained": true
+  },
+  {
+   "db": "car_1",
+   "V": 6,
+   "E": 5,
+   "queries": 58,
+   "retained": true
+  },
+  {
+   "db": "chinook_1",
+   "V": 11,
+   "E": 10,
+   "queries": 52,
+   "retained": true
+  },
+  {
+   "db": "cinema",
+   "V": 3,
+   "E": 2,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "city_record",
+   "V": 4,
+   "E": 3,
+   "queries": 22,
+   "retained": true
+  },
+  {
+   "db": "climbing",
+   "V": 2,
+   "E": 1,
+   "queries": 12,
+   "retained": true
+  },
+  {
+   "db": "club_1",
+   "V": 3,
+   "E": 2,
+   "queries": 48,
+   "retained": true
+  },
+  {
+   "db": "coffee_shop",
+   "V": 4,
+   "E": 2,
+   "queries": 2,
+   "retained": true
+  },
+  {
+   "db": "college_1",
+   "V": 7,
+   "E": 9,
+   "queries": 100,
+   "retained": true
+  },
+  {
+   "db": "college_2",
+   "V": 11,
+   "E": 20,
+   "queries": 65,
+   "retained": true
+  },
+  {
+   "db": "college_3",
+   "V": 8,
+   "E": 9,
+   "queries": 32,
+   "retained": true
+  },
+  {
+   "db": "company_1",
+   "V": 6,
+   "E": 0,
+   "queries": 1,
+   "retained": true
+  },
+  {
+   "db": "company_employee",
+   "V": 3,
+   "E": 2,
+   "queries": 5,
+   "retained": true
+  },
+  {
+   "db": "company_office",
+   "V": 3,
+   "E": 2,
+   "queries": 8,
+   "retained": true
+  },
+  {
+   "db": "concert_singer",
+   "V": 4,
+   "E": 3,
+   "queries": 18,
+   "retained": true
+  },
+  {
+   "db": "county_public_safety",
+   "V": 2,
+   "E": 1,
+   "queries": 14,
+   "retained": true
+  },
+  {
+   "db": "course_teach",
+   "V": 3,
+   "E": 2,
+   "queries": 12,
+   "retained": true
+  },
+  {
+   "db": "cre_Doc_Control_Systems",
+   "V": 11,
+   "E": 13,
+   "queries": 13,
+   "retained": true
+  },
+  {
+   "db": "cre_Doc_Template_Mgt",
+   "V": 4,
+   "E": 3,
+   "queries": 30,
+   "retained": true
+  },
+  {
+   "db": "cre_Doc_Tracking_DB",
+   "V": 8,
+   "E": 12,
+   "queries": 22,
+   "retained": true
+  },
+  {
+   "db": "cre_Docs_and_Epenses",
+   "V": 7,
+   "E": 6,
+   "queries": 28,
+   "retained": true
+  },
+  {
+   "db": "csu_1",
+   "V": 6,
+   "E": 5,
+   "queries": 36,
+   "retained": true
+  },
+  {
+   "db": "culture_company",
+   "V": 3,
+   "E": 2,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "customer_complaints",
+   "V": 4,
+   "E": 3,
+   "queries": 20,
+   "retained": true
+  },
+  {
+   "db": "customer_deliveries",
+   "V": 13,
+   "E": 15,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "customers_and_addresses",
+   "V": 7,
+   "E": 6,
+   "queries": 44,
+   "retained": true
+  },
+  {
+   "db": "customers_and_invoices",
+   "V": 9,
+   "E": 11,
+   "queries": 40,
+   "retained": true
+  },
+  {
+   "db": "customers_and_products_contacts",
+   "V": 7,
+   "E": 5,
+   "queries": 7,
+   "retained": true
+  },
+  {
+   "db": "customers_campaigns_ecommerce",
+   "V": 8,
+   "E": 7,
+   "queries": 7,
+   "retained": true
+  },
+  {
+   "db": "customers_card_transactions",
+   "V": 4,
+   "E": 2,
+   "queries": 26,
+   "retained": true
+  },
+  {
+   "db": "debate",
+   "V": 3,
+   "E": 3,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "decoration_competition",
+   "V": 3,
+   "E": 2,
+   "queries": 7,
+   "retained": true
+  },
+  {
+   "db": "department_management",
+   "V": 3,
+   "E": 2,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "department_store",
+   "V": 14,
+   "E": 13,
+   "queries": 42,
+   "retained": true
+  },
+  {
+   "db": "device",
+   "V": 3,
+   "E": 2,
+   "queries": 14,
+   "retained": true
+  },
+  {
+   "db": "document_management",
+   "V": 9,
+   "E": 7,
+   "queries": 14,
+   "retained": true
+  },
+  {
+   "db": "dog_kennels",
+   "V": 8,
+   "E": 7,
+   "queries": 52,
+   "retained": true
+  },
+  {
+   "db": "dorm_1",
+   "V": 5,
+   "E": 4,
+   "queries": 40,
+   "retained": true
+  },
+  {
+   "db": "driving_school",
+   "V": 6,
+   "E": 6,
+   "queries": 45,
+   "retained": true
+  },
+  {
+   "db": "e_government",
+   "V": 10,
+   "E": 9,
+   "queries": 16,
+   "retained": true
+  },
+  {
+   "db": "e_learning",
+   "V": 6,
+   "E": 5,
+   "queries": 48,
+   "retained": true
+  },
+  {
+   "db": "election",
+   "V": 3,
+   "E": 2,
+   "queries": 30,
+   "retained": true
+  },
+  {
+   "db": "election_representative",
+   "V": 2,
+   "E": 1,
+   "queries": 7,
+   "retained": true
+  },
+  {
+   "db": "employee_hire_evaluation",
+   "V": 4,
+   "E": 3,
+   "queries": 12,
+   "retained": true
+  },
+  {
+   "db": "entertainment_awards",
+   "V": 3,
+   "E": 2,
+   "queries": 7,
+   "retained": true
+  },
+  {
+   "db": "entrepreneur",
+   "V": 2,
+   "E": 1,
+   "queries": 18,
+   "retained": true
+  },
+  {
+   "db": "epinions_1",
+   "V": 4,
+   "E": 4,
+   "queries": 20,
+   "retained": true
+  },
+  {
+   "db": "farm",
+   "V": 4,
+   "E": 3,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "film_rank",
+   "V": 3,
+   "E": 2,
+   "queries": 16,
+   "retained": true
+  },
+  {
+   "db": "flight_1",
+   "V": 4,
+   "E": 3,
+   "queries": 26,
+   "retained": true
+  },
+  {
+   "db": "flight_2",
+   "V": 3,
+   "E": 2,
+   "queries": 48,
+   "retained": true
+  },
+  {
+   "db": "flight_4",
+   "V": 3,
+   "E": 3,
+   "queries": 34,
+   "retained": true
+  },
+  {
+   "db": "flight_company",
+   "V": 3,
+   "E": 2,
+   "queries": 8,
+   "retained": true
+  },
+  {
+   "db": "formula_1",
+   "V": 13,
+   "E": 17,
+   "queries": 49,
+   "retained": true
+  },
+  {
+   "db": "game_1",
+   "V": 4,
+   "E": 3,
+   "queries": 32,
+   "retained": true
+  },
+  {
+   "db": "game_injury",
+   "V": 3,
+   "E": 2,
+   "queries": 11,
+   "retained": true
+  },
+  {
+   "db": "gas_company",
+   "V": 3,
+   "E": 2,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "geo",
+   "V": 7,
+   "E": 6,
+   "queries": 136,
+   "retained": true
+  },
+  {
+   "db": "gymnast",
+   "V": 2,
+   "E": 1,
+   "queries": 22,
+   "retained": true
+  },
+  {
+   "db": "hr_1",
+   "V": 7,
+   "E": 7,
+   "queries": 33,
+   "retained": true
+  },
+  {
+   "db": "icfp_1",
+   "V": 4,
+   "E": 3,
+   "queries": 46,
+   "retained": true
+  },
+  {
+   "db": "inn_1",
+   "V": 2,
+   "E": 1,
+   "queries": 18,
+   "retained": true
+  },
+  {
+   "db": "insurance_and_eClaims",
+   "V": 7,
+   "E": 6,
+   "queries": 22,
+   "retained": true
+  },
+  {
+   "db": "insurance_fnol",
+   "V": 7,
+   "E": 7,
+   "queries": 20,
+   "retained": true
+  },
+  {
+   "db": "insurance_policies",
+   "V": 5,
+   "E": 4,
+   "queries": 16,
+   "retained": true
+  },
+  {
+   "db": "journal_committee",
+   "V": 3,
+   "E": 2,
+   "queries": 9,
+   "retained": true
+  },
+  {
+   "db": "loan_1",
+   "V": 3,
+   "E": 2,
+   "queries": 34,
+   "retained": true
+  },
+  {
+   "db": "local_govt_and_lot",
+   "V": 11,
+   "E": 15,
+   "queries": 11,
+   "retained": true
+  },
+  {
+   "db": "local_govt_in_alabama",
+   "V": 4,
+   "E": 3,
+   "queries": 8,
+   "retained": true
+  },
+  {
+   "db": "local_govt_mdm",
+   "V": 8,
+   "E": 7,
+   "queries": 9,
+   "retained": true
+  },
+  {
+   "db": "machine_repair",
+   "V": 4,
+   "E": 3,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "manufactory_1",
+   "V": 2,
+   "E": 1,
+   "queries": 20,
+   "retained": true
+  },
+  {
+   "db": "manufacturer",
+   "V": 3,
+   "E": 2,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "match_season",
+   "V": 4,
+   "E": 3,
+   "queries": 24,
+   "retained": true
+  },
+  {
+   "db": "medicine_enzyme_interaction",
+   "V": 3,
+   "E": 2,
+   "queries": 20,
+   "retained": true
+  },
+  {
+   "db": "mountain_photos",
+   "V": 3,
+   "E": 2,
+   "queries": 9,
+   "retained": true
+  },
+  {
+   "db": "movie_1",
+   "V": 3,
+   "E": 2,
+   "queries": 60,
+   "retained": true
+  },
+  {
+   "db": "museum_visit",
+   "V": 3,
+   "E": 2,
+   "queries": 8,
+   "retained": true
+  },
+  {
+   "db": "music_1",
+   "V": 4,
+   "E": 5,
+   "queries": 52,
+   "retained": true
+  },
+  {
+   "db": "music_2",
+   "V": 7,
+   "E": 8,
+   "queries": 74,
+   "retained": true
+  },
+  {
+   "db": "music_4",
+   "V": 3,
+   "E": 2,
+   "queries": 18,
+   "retained": true
+  },
+  {
+   "db": "musical",
+   "V": 2,
+   "E": 0,
+   "queries": 12,
+   "retained": true
+  },
+  {
+   "db": "network_1",
+   "V": 3,
+   "E": 4,
+   "queries": 32,
+   "retained": true
+  },
+  {
+   "db": "network_2",
+   "V": 2,
+   "E": 2,
+   "queries": 39,
+   "retained": true
+  },
+  {
+   "db": "news_report",
+   "V": 3,
+   "E": 2,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "orchestra",
+   "V": 4,
+   "E": 3,
+   "queries": 12,
+   "retained": true
+  },
+  {
+   "db": "party_host",
+   "V": 3,
+   "E": 2,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "party_people",
+   "V": 4,
+   "E": 4,
+   "queries": 22,
+   "retained": true
+  },
+  {
+   "db": "performance_attendance",
+   "V": 3,
+   "E": 2,
+   "queries": 5,
+   "retained": true
+  },
+  {
+   "db": "perpetrator",
+   "V": 2,
+   "E": 1,
+   "queries": 9,
+   "retained": true
+  },
+  {
+   "db": "pets_1",
+   "V": 3,
+   "E": 2,
+   "queries": 26,
+   "retained": true
+  },
+  {
+   "db": "phone_1",
+   "V": 3,
+   "E": 2,
+   "queries": 14,
+   "retained": true
+  },
+  {
+   "db": "phone_market",
+   "V": 3,
+   "E": 2,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "pilot_record",
+   "V": 3,
+   "E": 2,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "poker_player",
+   "V": 2,
+   "E": 1,
+   "queries": 16,
+   "retained": true
+  },
+  {
+   "db": "product_catalog",
+   "V": 5,
+   "E": 4,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "products_for_hire",
+   "V": 7,
+   "E": 8,
+   "queries": 8,
+   "retained": true
+  },
+  {
+   "db": "products_gen_characteristics",
+   "V": 6,
+   "E": 5,
+   "queries": 58,
+   "retained": true
+  },
+  {
+   "db": "program_share",
+   "V": 4,
+   "E": 4,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "protein_institute",
+   "V": 3,
+   "E": 2,
+   "queries": 9,
+   "retained": true
+  },
+  {
+   "db": "race_track",
+   "V": 2,
+   "E": 1,
+   "queries": 12,
+   "retained": true
+  },
+  {
+   "db": "railway",
+   "V": 4,
+   "E": 3,
+   "queries": 5,
+   "retained": true
+  },
+  {
+   "db": "real_estate_properties",
+   "V": 5,
+   "E": 4,
+   "queries": 2,
+   "retained": true
+  },
+  {
+   "db": "restaurant_1",
+   "V": 5,
+   "E": 4,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "restaurants",
+   "V": 3,
+   "E": 2,
+   "queries": 125,
+   "retained": true
+  },
+  {
+   "db": "riding_club",
+   "V": 5,
+   "E": 4,
+   "queries": 7,
+   "retained": true
+  },
+  {
+   "db": "roller_coaster",
+   "V": 2,
+   "E": 1,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "scholar",
+   "V": 10,
+   "E": 8,
+   "queries": 555,
+   "retained": true
+  },
+  {
+   "db": "school_bus",
+   "V": 3,
+   "E": 2,
+   "queries": 5,
+   "retained": true
+  },
+  {
+   "db": "school_finance",
+   "V": 3,
+   "E": 2,
+   "queries": 9,
+   "retained": true
+  },
+  {
+   "db": "school_player",
+   "V": 4,
+   "E": 3,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "scientist_1",
+   "V": 3,
+   "E": 2,
+   "queries": 30,
+   "retained": true
+  },
+  {
+   "db": "ship_1",
+   "V": 2,
+   "E": 1,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "ship_mission",
+   "V": 2,
+   "E": 1,
+   "queries": 8,
+   "retained": true
+  },
+  {
+   "db": "shop_membership",
+   "V": 4,
+   "E": 4,
+   "queries": 18,
+   "retained": true
+  },
+  {
+   "db": "singer",
+   "V": 2,
+   "E": 1,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "small_bank_1",
+   "V": 3,
+   "E": 2,
+   "queries": 40,
+   "retained": true
+  },
+  {
+   "db": "soccer_1",
+   "V": 7,
+   "E": 5,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "soccer_2",
+   "V": 3,
+   "E": 2,
+   "queries": 38,
+   "retained": true
+  },
+  {
+   "db": "solvency_ii",
+   "V": 12,
+   "E": 10,
+   "queries": 5,
+   "retained": true
+  },
+  {
+   "db": "sports_competition",
+   "V": 5,
+   "E": 5,
+   "queries": 8,
+   "retained": true
+  },
+  {
+   "db": "station_weather",
+   "V": 4,
+   "E": 3,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "store_1",
+   "V": 12,
+   "E": 10,
+   "queries": 50,
+   "retained": true
+  },
+  {
+   "db": "store_product",
+   "V": 5,
+   "E": 3,
+   "queries": 14,
+   "retained": true
+  },
+  {
+   "db": "storm_record",
+   "V": 3,
+   "E": 2,
+   "queries": 24,
+   "retained": true
+  },
+  {
+   "db": "student_1",
+   "V": 2,
+   "E": 0,
+   "queries": 28,
+   "retained": true
+  },
+  {
+   "db": "student_assessment",
+   "V": 9,
+   "E": 9,
+   "queries": 37,
+   "retained": true
+  },
+  {
+   "db": "student_transcripts_tracking",
+   "V": 11,
+   "E": 11,
+   "queries": 36,
+   "retained": true
+  },
+  {
+   "db": "swimming",
+   "V": 4,
+   "E": 3,
+   "queries": 11,
+   "retained": true
+  },
+  {
+   "db": "theme_gallery",
+   "V": 3,
+   "E": 2,
+   "queries": 18,
+   "retained": true
+  },
+  {
+   "db": "tracking_grants_for_research",
+   "V": 12,
+   "E": 11,
+   "queries": 46,
+   "retained": true
+  },
+  {
+   "db": "tracking_orders",
+   "V": 7,
+   "E": 7,
+   "queries": 40,
+   "retained": true
+  },
+  {
+   "db": "tracking_share_transactions",
+   "V": 7,
+   "E": 7,
+   "queries": 16,
+   "retained": true
+  },
+  {
+   "db": "tracking_software_problems",
+   "V": 6,
+   "E": 7,
+   "queries": 32,
+   "retained": true
+  },
+  {
+   "db": "train_station",
+   "V": 3,
+   "E": 2,
+   "queries": 8,
+   "retained": true
+  },
+  {
+   "db": "tvshow",
+   "V": 3,
+   "E": 2,
+   "queries": 18,
+   "retained": true
+  },
+  {
+   "db": "twitter_1",
+   "V": 3,
+   "E": 3,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "university_basketball",
+   "V": 2,
+   "E": 1,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "voter_1",
+   "V": 3,
+   "E": 2,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "voter_2",
+   "V": 2,
+   "E": 7,
+   "queries": 28,
+   "retained": true
+  },
+  {
+   "db": "wedding",
+   "V": 3,
+   "E": 3,
+   "queries": 6,
+   "retained": true
+  },
+  {
+   "db": "wine_1",
+   "V": 3,
+   "E": 2,
+   "queries": 30,
+   "retained": true
+  },
+  {
+   "db": "workshop_paper",
+   "V": 3,
+   "E": 2,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "world_1",
+   "V": 4,
+   "E": 2,
+   "queries": 46,
+   "retained": true
+  },
+  {
+   "db": "wrestler",
+   "V": 2,
+   "E": 1,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "wta_1",
+   "V": 3,
+   "E": 3,
+   "queries": 10,
+   "retained": true
+  },
+  {
+   "db": "yelp",
+   "V": 7,
+   "E": 7,
+   "queries": 92,
+   "retained": true
+  }
+ ],
+ "skipped": {}
+}
