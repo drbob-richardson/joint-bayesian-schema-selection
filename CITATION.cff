@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper."
+title: "Joint Bayesian Selection of Schema Subgraphs for Database Question Answering"
+abstract: >-
+  Fits a hierarchical Bayesian model that combines textual evidence with a
+  database's foreign-key graph and assigns a probability to each complete set
+  of tables, rather than ranking tables independently. For schemas with at most
+  14 tables the normalizing constant is computed by summing over all subsets,
+  so the conditional likelihood is exact.
+type: software
+authors:
+  - family-names: Richardson
+    given-names: Robert
+    affiliation: "Department of Statistics, Brigham Young University"
+    email: richardson@stat.byu.edu
+license: MIT
+repository-code: "https://github.com/drbob-richardson/joint-bayesian-schema-selection"
+keywords:
+  - Bayesian statistics
+  - Markov random field
+  - schema linking
+  - text-to-SQL
+  - uncertainty quantification
+preferred-citation:
+  type: article
+  title: "Joint Bayesian Selection of Schema Subgraphs for Database Question Answering"
+  authors:
+    - family-names: Richardson
+      given-names: Robert
+      affiliation: "Department of Statistics, Brigham Young University"
+  year: 2026
+  journal: "arXiv preprint arXiv:2609.20294"

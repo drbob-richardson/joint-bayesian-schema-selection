@@ -1,0 +1,26 @@
+{
+  "title": "Joint Bayesian Selection of Schema Subgraphs for Database Question Answering",
+  "description": "Code and derived results for the paper of the same name. Fits a hierarchical Bayesian model that combines textual evidence with a database's foreign-key graph and assigns a probability to each complete set of tables. For schemas with at most 14 tables the normalizing constant is computed by summing over all subsets, so the conditional likelihood is exact.",
+  "upload_type": "software",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Richardson, Robert",
+      "affiliation": "Department of Statistics, Brigham Young University"
+    }
+  ],
+  "keywords": [
+    "Bayesian statistics",
+    "Markov random field",
+    "schema linking",
+    "text-to-SQL",
+    "uncertainty quantification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2609.20294",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    }
+  ]
+}
