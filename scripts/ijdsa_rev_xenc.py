@@ -1,4 +1,4 @@
-r"""Cross-encoder unary scores, for reviewer A's M8.
+r"""Cross-encoder unary scores.
 
 M8 asks for a comparison against "a cross-encoder in the style of RESDSQL". That ask is
 different in kind from the LLM-prompted linkers in the same comment (CHESS, DIN-SQL, C3): a

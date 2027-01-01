@@ -1,8 +1,8 @@
 r"""M10, second half: does posterior uncertainty tell a later stage WHEN to widen?
 
-Reviewer A's M10 asks for exactly this: "compare containment against added context when widening is
-triggered by posterior uncertainty versus by a non-probabilistic trigger." Section 19 of the ledger
-answered the other half of M10, downstream execution accuracy, and left this open. It needs no LLM.
+Compare containment against added context when widening is triggered by posterior
+uncertainty versus by a non-probabilistic trigger. The downstream execution accuracy
+half of this question is measured separately. This script needs no LLM.
 
 The question is a budget-allocation question. Given a total table budget spread over queries, is it
 better to spend it uniformly, to spend it by schema size, or to spend more of it on the queries the
@@ -20,7 +20,7 @@ Rules, each swept over its own parameter to trace a containment-versus-context c
                    marginal-thr it is scale-free in the number of tables.
     joint-set      union of the tables appearing in the smallest set of CONFIGURATIONS carrying
                    posterior mass >= gamma. This is the object the paper's Table S1 reports, and
-                   the reviewer's note that it is "only roughly even with a tuned top-k rule" is
+                   the note that it is "only roughly even with a tuned top-k rule" is
                    the claim being checked.
 
 Reported at matched mean context by linear interpolation along each curve, with the contrast
@@ -178,7 +178,7 @@ def main():
             row = [interp([(a, b) for a, b, _, _ in cv], x) for x in (2.0, 2.5, 3.0, 3.5, 4.0, 5.0)]
             print(f"  {nm:<14}" + "".join("      ---" if np.isnan(v) else f"{v:>9.4f}" for v in row))
 
-        # the comparison the reviewer asked for: adaptive against non-probabilistic, matched budget
+        # the comparison that matters: adaptive against non-probabilistic, matched budget
         print(f"\n  paired contrast at matched mean context, bootstrapped over databases:")
         for probe in (2.5, 3.0, 3.5):
             base = min(curves["fixed-k"], key=lambda t: abs(t[0] - probe))

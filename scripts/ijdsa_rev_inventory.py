@@ -1,4 +1,4 @@
-r"""Database inventory for reviewer B comment 1(a).
+r"""Database inventory.
 
 B: "provide a complete table listing all retained and excluded BIRD/Spider databases with
 |V|, |E|, and query counts."

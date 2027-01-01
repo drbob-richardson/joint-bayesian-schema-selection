@@ -1,4 +1,4 @@
-r"""Expanded Laplace-vs-HMC validation with convergence diagnostics, for reviewer B comment 3.
+r"""Expanded Laplace-vs-HMC validation with convergence diagnostics.
 
 B: Supplement S2 "validates the Laplace approximation against HMC on only a single held-out
 fold per dataset, omits standard convergence diagnostics (R-hat, bulk/tail ESS, divergent

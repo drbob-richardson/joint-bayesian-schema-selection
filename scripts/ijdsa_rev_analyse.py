@@ -15,7 +15,7 @@ Statistical conventions, applied everywhere and deliberately strict
 -------------------------------------------------------------------
 1. The resampling unit is the DATABASE, not the query. Queries within a database share a schema,
    a graph and a random effect, so query-level resampling understates uncertainty. The submitted
-   paper used query-level resampling; reviewer M5 asked for this.
+   paper used query-level resampling.
 2. 20,000 bootstrap draws. Databases are drawn with replacement and EVERY query in a drawn
    database is carried.
 3. A contrast is "RESOLVED" only when the 95% interval EXCLUDES zero. An interval whose bound sits

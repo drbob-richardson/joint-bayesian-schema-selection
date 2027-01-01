@@ -1,7 +1,7 @@
 r"""WHY does calibrated PageRank beat the MRF on marginal Brier and log loss?
 
-Reviewer B's comment 5 asks whether exact normalisation over 2^|V| beats lightweight diffusion "in
-both recall and calibration". It does not: recall and precision tie, and PageRank + Platt wins
+Does exact normalisation over 2^|V| beat lightweight diffusion in both recall and
+calibration? It does not: recall and precision tie, and PageRank + Platt wins
 marginal Brier and log loss, resolved, on both datasets. Before proposing any remedy, this script
 asks which PART of the proper score the MRF is losing.
 

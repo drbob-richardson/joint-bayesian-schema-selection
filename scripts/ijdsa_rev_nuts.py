@@ -1,4 +1,4 @@
-r"""Laplace-vs-NUTS validation, the proper version of reviewer B comment 3.
+r"""Laplace-vs-NUTS validation.
 
 ijdsa_rev_hmc.py established the direction -- divergences persist at a correctly adapted step
 size, concentrated in the database-level coupling random effects -- but could not give a

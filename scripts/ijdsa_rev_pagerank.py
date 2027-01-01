@@ -1,4 +1,4 @@
-r"""Calibrated PageRank diffusion baseline, for reviewer B comment 5.
+r"""Calibrated PageRank diffusion baseline.
 
 B: "Including a calibrated PageRank diffusion + logistic/Platt baseline in Tables 1-4 would
 test whether exact Ising normalization over 2^|V| subsets outperforms lightweight graph

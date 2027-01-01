@@ -1,4 +1,4 @@
-r"""Marginal calibration and predictive-set coverage on BEAVER, for reviewer B comment 1(d).
+r"""Marginal calibration and predictive-set coverage on BEAVER.
 
 B: "evaluate marginal calibration and predictive-set coverage on BEAVER, since calibrated joint
 uncertainty is claimed as the method's primary advantage over PageRank diffusion."

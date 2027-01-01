@@ -10,7 +10,7 @@ This script drops the softplus (R.SIGNED) and refits, so beta_d may be negative,
 fitted coupling per database under both links side by side. Three things are worth reading:
 
   1. HOW MANY databases fit beta_d < 0. If none do, the positivity constraint costs nothing and
-     the reviewers' attraction story is right. If several do, the constraint is binding and the
+     the attraction story is right. If several do, the constraint is binding and the
      paper's negative results have a parameterisation explanation rather than a graph explanation.
 
   2. WHAT KIND of schema goes negative. Density and mean degree are printed alongside, because

@@ -1,8 +1,8 @@
-"""IJDSA revision runs (round-1 reviews). Claim-integrity and reviewer-requested experiments.
+"""Experiment runs for the schema subgraph selection paper.
 
     ./.venv/bin/python scripts/ijdsa_rev_runs.py <mode> <bird|spider|bird11|spider_full|bird_full>
 
-SCALE. `spider_full` (159 databases) and `bird_full` (72) answer reviewer A's M6. Both are
+SCALE. `spider_full` (159 databases) and `bird_full` (72) extend the corpus to full scale. Both are
 DDL-only by necessity, so both must be run with DDL=1 and compared against `ddl` on their dev-split
 counterpart, never against `xfit`. Both also need more Adam steps than the submitted 300/250 to
 converge: see MAP_STEPS and LODO_STEPS below.
@@ -19,7 +19,7 @@ modes
   unary   M8. A STRONG independent baseline that gets graph-derived NODE features (degree,
           articulation, 2-hop size) but no coupling, against the coupled model. Tests whether the
           gain is about joint structure or merely about graph information.
-  ddl     reviewer B's DDL-only ablation: the value-match feature zeroed, everything else equal.
+  ddl     DDL-only ablation: the value-match feature zeroed, everything else equal.
 
 env
   MIN_GOLD=1   include single-table questions (M7). Default 2 = the submitted setting.
@@ -99,7 +99,7 @@ def node_features(o):
 def xenc_feature(out, ds):
     """Cross-encoder unary score per (question, table), z-scored like the other features.
 
-    Reviewer A's M8 asks for a cross-encoder in the style of RESDSQL. Scores come from
+    A cross-encoder in the style of RESDSQL. Scores come from
     scripts/ijdsa_rev_xenc.py (ms-marco-MiniLM-L-6-v2, zero-shot) and are cached in
     data/xenc_<ds>.json. build_features standardizes phi globally, so this column is
     standardized the same way to keep the prior on theta comparable across features.
@@ -131,7 +131,7 @@ def grouped_fold(out, seed=0):
     explicit `seed`, which is stable across processes, and TMPL_SEED selects the draw so the
     split-to-split spread can be measured rather than assumed (scripts/ijdsa_rev_tmpl_seeds.py).
 
-    Reviewer B comment 2: the submitted DS cross-fit splits queries within a database at
+    The submitted DS cross-fit splits queries within a database at
     random, "allowing near-duplicate schema-selection signatures to appear in both training
     and test folds". B names grouping by SQL template or by gold table subset. build_features
     keeps the gold set but not the SQL string, so the key here is (database, gold set), which
@@ -322,8 +322,8 @@ def run_select(M, fold, dbi, dump, knobs):
     This is the honest version of the section 5.3 protocol, generalised. The knob never sees the
     outer test fold: inside each training fold the queries are halved, the knob is chosen by
     marginal Brier on the held-back half, and the model is then REFIT on the whole training fold
-    at the chosen value. Reporting a knob tuned on the test fold would be the exact leakage
-    reviewer B's comment 2 objects to elsewhere, so the inner split is the point of this mode.
+    at the chosen value. Reporting a knob tuned on the test fold would be exactly the leakage
+    this mode exists to avoid, so the inner split is the point of it.
 
     The beta = 0 baseline arms are refit at the SAME chosen knob, so the comparison stays paired."""
     K = int(os.environ.get("HB_K", "25"))
@@ -717,7 +717,7 @@ def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "xfit"
     ds = sys.argv[2] if len(sys.argv) > 2 else "bird"
     out, T, fold, dbs, dbi = R.load(ds)
-    # EMB=bge swaps the encoder (reviewer B comment 5), so it must not share a dump name with
+    # EMB=bge swaps the encoder, so it must not share a dump name with
     # the OpenAI-embedding runs. An earlier version did and silently overwrote xfit_bird.npz.
     tag = (f"{mode}{'_sg1' if os.environ.get('MIN_GOLD') == '1' else ''}"
            f"{'_bge' if os.environ.get('EMB') == 'bge' else ''}"
@@ -733,7 +733,7 @@ def main():
     # combined with tmpl/centered/lodo. Needed because bird11 has no database files for three
     # of its schemas and so must always run DDL-only; a matched comparison at 8 databases
     # therefore needs DDL-only there too.
-    if mode == "ddl" or os.environ.get("DDL") == "1":  # reviewer B: DDL only, value-match removed
+    if mode == "ddl" or os.environ.get("DDL") == "1":  # DDL only, value-match removed
         for o in out:
             o["phi"][:, 5] = 0.0
             o["phi_t"] = torch.tensor(o["phi"])
@@ -781,7 +781,7 @@ def main():
     if mode == "explink":      # A-M2: a log-normal prior on beta_d
         R.LINK[0] = "exp"
         print("  [explink] beta_d = exp(b0 + sigma_b z), so beta_d is LOG-NORMAL across"
-              "\n            databases. This is the alternative reviewer A's M2 names.")
+              "\n            databases. This is the log-normal alternative.")
     # M8 has two separate ways to strengthen the independent arm, and the sharpest form of the
     # comment is both at once: a real reranker AND the graph-derived node features. They used to be
     # `mode ==` branches, so only one could ever apply. XENC=1 now works on any mode the way DDL=1

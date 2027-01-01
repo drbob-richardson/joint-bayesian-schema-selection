@@ -1,4 +1,4 @@
-"""Full hierarchical Bayesian version (Route 2 of the BA review): a Bayesian autologistic/CRF model over
+"""Full hierarchical Bayesian version: a Bayesian autologistic/CRF model over
 schema selections, with database-level random effects, reported via the POSTERIOR PREDICTIVE.
 
 Model. For query q in database d, unary log-odds a_{q,t}=theta^T phi_{q,t}. The conditional (autologistic)
@@ -68,7 +68,7 @@ def build_features():
             gold = {x.name.lower() for x in g.find_all(exp.Table)} & set(tbls)
         except Exception:
             continue
-        # MIN_GOLD=1 includes single-table questions (reviewer request M7); default 2 is the
+        # MIN_GOLD=1 includes single-table questions; default 2 is the
         # submitted setting, so existing runs are unchanged.
         if len(gold) >= int(os.environ.get("MIN_GOLD", "2")):
             items.append((db, e["question"], gold))
@@ -98,7 +98,7 @@ def build_features():
     # The transform is recorded because it is DATASET-SPECIFIC. Applying a theta fitted on one
     # dataset to another means putting both on the same scale first, and without mu and sd the
     # second dataset's features silently arrive in different units. Needed to carry a fit from the
-    # small BIRD schemas to the large ones for reviewer B's Comment 1(b); harmless otherwise.
+    # small BIRD schemas to the large ones; harmless otherwise.
     global STD
     STD = {"mu": mu.copy(), "sd": sd.copy()}
     rng = np.random.RandomState(0)

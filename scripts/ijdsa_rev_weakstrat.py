@@ -1,9 +1,9 @@
-r"""Weakly-signalled stratification with DATABASE-clustered intervals (reviewer M5).
+r"""Weakly-signalled stratification with DATABASE-clustered intervals.
 
 Analysis 3 of the manuscript splits containment gains by whether a query contains a
 weakly-signalled required table. The submitted version resampled QUERIES, so the
-intervals ignored within-database correlation, and the reviewer asked for the same
-database-clustered treatment applied to the schema-size strata. This script supplies it.
+intervals ignored within-database correlation. The same database-clustered treatment
+applies to the schema-size strata. This script supplies it.
 
 The setup matches the paragraph exactly: development samples, logistic scores fitted by
 query fold (that is what build() returns), coupling chosen on the other databases, and
@@ -17,8 +17,7 @@ Two things are reported per stratum that the query bootstrap could not give:
         enforced convention in ijdsa_rev_analyse.py
 
 A database-clustered interval on 8 BIRD or 20 Spider databases is wide by construction.
-That is the honest width, not a defect of the estimator, and it is the point of the
-reviewer's comment.
+That is the honest width, not a defect of the estimator, and it is the point.
 
   ./.venv/bin/python scripts/ijdsa_rev_weakstrat.py [bird|spider]
 """

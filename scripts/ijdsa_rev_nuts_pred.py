@@ -1,4 +1,4 @@
-r"""Does the Laplace approximation change the numbers the paper reports? (reviewer B, comment 3)
+r"""Does the Laplace approximation change the numbers the paper reports?
 
 ijdsa_rev_nuts.py measured the approximation error in PARAMETER space: with converged NUTS
 (R-hat < 1.01, bulk ESS 415-789) the whitened marginals show the fixed effects essentially exact

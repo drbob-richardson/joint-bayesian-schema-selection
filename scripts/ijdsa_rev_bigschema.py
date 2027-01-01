@@ -1,4 +1,4 @@
-r"""Reviewer B's Comment 1(b): the schemas exact enumeration cannot reach.
+r"""The schemas exact enumeration cannot reach.
 
 THE COMMENT. The |V| <= 14 truncation "creates an awkward empirical gap". The paper argues schema
 linking matters on large schemas and then evaluates on small ones. The submitted answer was the
@@ -78,8 +78,8 @@ def cmd_fit():
     R.BETA_OFF[0] = False
     Pm = M.fit_map(idx, steps=STEPS)
     Ps = M.laplace_samples(Pm, idx, k=K_DRAWS)
-    # The beta=0 baseline is REFIT, not the coupled fit with beta switched off afterwards. That is
-    # reviewer A's M3 and it is the only fair comparison: the independent model gets to choose its
+    # The beta=0 baseline is REFIT, not the coupled fit with beta switched off afterwards. That
+    # is the only fair comparison: the independent model gets to choose its
     # own intercept rather than inheriting one that was compensating for a coupling.
     R.BETA_OFF[0] = True
     Pf = M.fit_map(idx, steps=STEPS)

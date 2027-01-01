@@ -1,4 +1,4 @@
-r"""Database-clustered intervals on the Laplace-vs-NUTS predictive contrasts (reviewer B, comment 3).
+r"""Database-clustered intervals on the Laplace-vs-NUTS predictive contrasts.
 
 ijdsa_rev_nuts_pred.py reports the eight-fold LODO predictive under three draw sets, but it
 stores only means and sds over queries. The verdicts everywhere else in this revision use a

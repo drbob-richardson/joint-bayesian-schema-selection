@@ -16,7 +16,7 @@ other component -- the foreign-key graph, the exact enumeration, the coupling fi
 leave-one-database-out -- is untouched. We report gold-set containment at a fixed table
 budget, the deployable metric of the companion script.
 
-The prediction, and the reason this matters beyond answering a referee: structure and a
+The prediction, and the reason this matters: structure and a
 strong unary channel are substitutes, not complements. A linker good enough to identify
 the gold tables on its own leaves the graph nothing to add, so the coupling's benefit
 should be largest for a weak field and vanish as the field strengthens. If instead the

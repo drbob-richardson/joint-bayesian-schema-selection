@@ -1,4 +1,4 @@
-"""Shared model code for the IJDSA revision runs (round-1 reviews).
+"""Shared model code for the experiment runs.
 
 The autologistic selection model of bayes_subgraph_hbayes.py, reimplemented at module level so
 the revision experiments can import it. The data pipeline (build_features, db_tensors) is imported
@@ -18,7 +18,7 @@ Two switches drive the revision experiments:
   BETA_OFF  zero the coupling DURING FITTING, so the beta=0 baseline estimates its own intercept.
             The submitted baseline instead zeroed beta while keeping the coupled fit's intercept;
             Proposition 3 says that intercept is driven negative to compensate for attractive
-            coupling, so reusing it makes the baseline under-select. That was reviewer M3.
+            coupling, so reusing it makes the baseline under-select.
   BETA_FIX  clamp beta_d to a constant for every database, for the coupling sweep.
   SIGNED    drop the softplus so beta_d may go negative; see the comment on the flag below.
 """
@@ -32,8 +32,7 @@ BETA_OFF = [False]
 BETA_FIX = [None]
 # CENTERED swaps the uncentered pair term beta*sum x_s x_t for the centered autologistic
 # interaction beta*sum (x_s - mu_s)(x_t - mu_t) of Caragea and Kaiser, where mu is the
-# independent (large-scale) expectation sigmoid(a_t + alpha_d). Asked for three times:
-# reviewer A's M2 and reviewer B's comments 2 and 4.
+# independent (large-scale) expectation sigmoid(a_t + alpha_d).
 #
 # Expanding, sum (x_s - mu_s)(x_t - mu_t) = sum x_s x_t - sum_t x_t * (sum_{s~t} mu_s) + c,
 # and c does not depend on x so it cancels in the normalisation. The centered model is
@@ -57,8 +56,8 @@ CENTERED = [False]
 #    a falsifiable prediction of the diagnosis, and the cheapest check that this flag works.
 SIGNED = [False]
 # LINK generalises the map from (b0 + sigma_b z) to beta_d. "softplus" is the submitted model.
-# "identity" is SIGNED. "exp" makes beta_d log-normal across databases, which is the alternative
-# reviewer A's M2 asks for by name ("a tighter or log-normal prior on beta_d").
+# "identity" is SIGNED. "exp" makes beta_d log-normal across databases, a tighter or
+# log-normal prior on beta_d.
 LINK = ["softplus"]
 # PAIRSTAT picks the per-mask pair statistic the coupling multiplies.
 #   "ec"  selected edge COUNT, the submitted model. Maximised by dense induced subgraphs.
@@ -74,7 +73,7 @@ PAIRSTAT = ["ec"]
 # an autologistic field, FKG no longer applies, and Propositions 2 and 3 do not cover it. Exact
 # enumeration is unaffected, since Z is already a sum over all 2^|V| masks. That is the point: no
 # diffusion kernel or local message rule can represent this term, which is why it is the one
-# answer to reviewer B's comment 5 that needs the enumeration rather than merely permitting it.
+# term that needs the enumeration rather than merely permitting it.
 CONN = [False]
 # ETYPE splits the pair term by edge type. ec = ecplain + echub, so beta_d * ec + b2 * echub gives
 # plain edges beta_d and hub edges beta_d + b2, with one extra global scalar. An edge is a HUB edge
@@ -89,7 +88,7 @@ HUBDEG = [3]
 # fold. Section 5.3 already does this informally for beta alone and wins 6 of 8 cells.
 ETA = [1.0]
 # BPRIOR scales the prior sd on b0 and sigma_b ONLY, leaving theta and the alpha hierarchy alone.
-# This is the "tighter prior on beta_d" half of reviewer A's M2.
+# This is the "tighter prior on beta_d" variant.
 BPRIOR = [1.0]
 # Section 24 found BPRIOR null, and the reason is that it moved two things at once in opposite
 # directions. Under a softplus link a N(0, 3^2) prior on b0 puts the PRIOR MODE of beta_d at
@@ -100,7 +99,7 @@ BPRIOR = [1.0]
 #
 # B0MEAN  recentres the prior on b0. The prior mode of beta_d becomes softplus(B0MEAN).
 # SBPRIOR scales the half-normal prior sd on sigma_b ALONE, which is the "shrinkage adjustments
-#         on sigma_beta" that reviewer B's comment 2 asks for by name and that BPRIOR conflated
+#         on sigma_beta", which BPRIOR conflated
 #         with the b0 prior. sigma_b fits at 2.1-2.5 against a Half-Normal(1) prior, so the
 #         likelihood is overwhelming that prior, and sigma_b is what drives the 65-80% Jensen gap.
 # DBCOV regresses BOTH random effects on observable DATABASE-LEVEL covariates:

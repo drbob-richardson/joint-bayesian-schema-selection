@@ -1,4 +1,4 @@
-"""Exact-posterior pilot for the Bayesian subgraph-selection paper (BA target).
+"""Exact-posterior pilot for the Bayesian subgraph-selection paper.
 
 Schema graphs are tiny (<=14 tables here), so the joint MRF posterior
     p(x) ∝ exp( sum_t a_t x_t + beta sum_{(s,t) in E} x_s x_t )
@@ -38,7 +38,7 @@ if DATASET == "bird":
                emb=os.path.join(ROOT, "data", "bridge_emb.json"), seed=None,
                valcache=os.path.join(ROOT, "data", "bird_value_tokens.json"))
 elif DATASET == "bird11":
-    # Reviewer A's M6: BIRD dev has 11 databases, the submitted sample used 8. The three that
+    # BIRD dev has 11 databases, the submitted sample used 8. The three that
     # were missing -- card_games, codebase_community, european_football_2 -- were absent only
     # because their .sqlite files were never downloaded, NOT for any methodological reason:
     # all three have |V| <= 14 (6, 7, 8 tables) so exact enumeration applies to them. Their
@@ -53,7 +53,7 @@ elif DATASET == "bird11":
                valcache=os.path.join(ROOT, "data", "bird_value_tokens.json"),
                tables_json=os.path.join(ROOT, "data", "bird", "dev_tables.json"))
 elif DATASET == "bird_full":
-    # Reviewer A's M6, the BIRD half. The submitted BIRD analysis used 8 of the 11 dev databases,
+    # The BIRD half. The submitted BIRD analysis used 8 of the 11 dev databases,
     # and the 11 -> 8 reduction was entirely three missing .sqlite files, not the |V| <= 14 limit:
     # every BIRD dev schema has at most 13 tables. This adds the 69 train-split databases, disjoint
     # from dev by construction (zero db_id overlap, asserted in the builder), for 72 databases with
@@ -73,7 +73,7 @@ elif DATASET == "bird_full":
                valcache=os.path.join(ROOT, "data", "_bird_full_no_valcache.json"),
                tables_json=os.path.join(ROOT, "data", "bird_full", "tables.json"))
 elif DATASET == "bird_big":
-    # Reviewer B's Comment 1(b): the schemas exact enumeration CANNOT reach. These are the eight
+    # The schemas exact enumeration CANNOT reach. These are the eight
     # BIRD databases above 14 tables, from `books` at 15 to `works_cycles` at 65, carrying 2,289
     # multi-table questions, which build_bird_full.py counts and skips as `bigschema`. They are
     # disjoint from bird_full by construction (the opposite size filter), so a model fitted on the
@@ -93,7 +93,7 @@ elif DATASET == "bird_big":
                valcache=os.path.join(ROOT, "data", "_bird_big_no_valcache.json"),
                tables_json=os.path.join(ROOT, "data", "bird_big", "tables.json"))
 elif DATASET == "spider_full":
-    # Reviewer A's M6: the submitted analysis used Spider's DEV split only, 20 databases, which
+    # The submitted analysis used Spider's DEV split only, 20 databases, which
     # was never a methodological choice but simply what had been downloaded. This adds the 140
     # train_spider databases and the 6 in train_others, disjoint from dev by construction, for 159
     # databases with 2-14 tables. Built by scripts/build_spider_full.py from the public archive.
@@ -235,7 +235,7 @@ def value_tokens(db):
 
 
 def embed_local(texts):
-    """Open-weight encoder, for reviewer B comment 5's robustness-across-representations ask.
+    """Open-weight encoder, for robustness across representations.
 
     BAAI/bge-small-en-v1.5 via sentence-transformers, 384-dim against text-embedding-3-small's
     1536. Only cosine similarities are used downstream, so the dimension change is immaterial.

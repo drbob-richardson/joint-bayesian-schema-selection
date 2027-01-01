@@ -19,6 +19,7 @@ by summing over all 2^|V| subsets and the conditional likelihood is exact.
 ```
 src/bnp_nl2sql/   model and feature code imported by the scripts
 scripts/          experiment entry points (see below)
+examples/         a worked example that runs without benchmark data
 results/          derived results as JSON, plus RESULTS.md, the consolidated table
 ```
 
@@ -35,6 +36,18 @@ pip install -r requirements.txt
 
 `requirements.txt` lists the core dependencies. The sampling checks additionally need a NUTS
 implementation, and the downstream SQL experiment needs an OpenAI API key in `OPENAI_API_KEY`.
+
+## Quickstart
+
+```sh
+python examples/quickstart.py
+```
+
+This needs no benchmark data. It builds a four-table toy schema where the question names
+two tables directly and a third, the one that joins them, shares almost no words with the
+question. An independent selector ranks that join table below an irrelevant one and picks
+the wrong set. Turning on the coupling recovers the right set. It is the example worked
+through in Section 3 of the paper.
 
 ## Data
 

@@ -6,7 +6,7 @@ machine-readable counterpart: one pass over every dump in reviews/runs, emitting
     paper/2-subgraph-ijdsa/results/results.json   every cell, for pulling numbers while writing
     paper/2-subgraph-ijdsa/results/RESULTS.md     the same thing as readable tables
 
-Numbers only. The reviewer reports stay in reviews/, which is gitignored; these are the paper's
+Numbers only. Working notes stay in reviews/, which is gitignored; these are the paper's
 own results and are tracked, so a table in the manuscript can be checked against them.
 
 Every interval is the database-clustered bootstrap of ijdsa_rev_analyse.py: 20,000 draws,

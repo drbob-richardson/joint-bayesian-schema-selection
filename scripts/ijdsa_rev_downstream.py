@@ -1,12 +1,11 @@
 r"""M10: does the retrieval gain reach downstream SQL execution accuracy?
 
-Reviewer A's M10 is the only request in the whole report set with no evidence at all. The paper
-motivates schema selection by question answering and never measures it.
+The paper motivates schema selection by question answering, so this measures it.
 
 `scripts/downstream_ex.py` already attempted this and is NOT reusable for the revision. Its coupled
 arm is a fixed beta = 1.0 field on the older `bayes_subgraph_v2` pipeline, and it compares against
-COSINE. Reviewer A's M3 is precisely that an unfair independent baseline flatters the coupled
-model, so a downstream win over cosine would restate the criticised comparison in a new metric.
+COSINE. An unfair independent baseline flatters the coupled model, so a downstream win
+over cosine would restate a criticised comparison in a new metric.
 
 Here the arms are the paper's own estimators, under the paper's own out-of-domain protocol:
 
